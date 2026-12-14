@@ -3,8 +3,8 @@ Add Sales Analysis with Python
 
 1. Project Overview
 
-This project's goal is to use Python to calculate sales revenue and created data visualizations with matplotlibin.
-
+The goal of this project is to use Python to calculate sales revenue and created data visualizations with matplotlibin.
+ 
 2. Project Objectives
 
 Load sales data from a CSV file.
@@ -28,19 +28,29 @@ CSV
 4. Project Structure
 
 CodeinPlaceDemo/
-│
 ├── README.md
-│
-├── my_project/
-│   ├── sales_analysis.py
-│   ├── data/
-│   │   └── sales_data.csv
-│   └── results/
-│       └── revenue_by_product.png
-│
-└── requirements.txt
+└── my_project/
+    ├── sales_analysis.py
+    ├── data/
+    │   └── sales_data.csv
+    └── results/
+        └── revenue_by_product.png
 
-5. What I Learned
+5. How to Run the Project
+
+Step 1: Install Python Libraries
+
+python -m pip install pandas matplotlib
+
+Step 2: Run the Program
+
+From the repository's main directory, run:
+
+python my_project/sales_analysis.py
+
+The program reads the CSV dataset, calculates sales metrics, displays summary results, and generates charts in the results folder.
+
+6. What I Learned
 
 Through this project, I practiced:
 
